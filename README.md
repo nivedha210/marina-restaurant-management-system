@@ -1,4 +1,8 @@
 # 🍽️ Marina Restaurant Management System
+ ## 🎥 Demo Video
+
+[Watch Demo Video Here]
+https://drive.google.com/file/d/1v-qShIN14DxA3GUEf4ddC0P_5n9_UygL/view?usp=drive_link
 
 A full-stack restaurant management web application built using Flask and SQLite.
 
