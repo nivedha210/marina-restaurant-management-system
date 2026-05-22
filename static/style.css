@@ -1,0 +1,95 @@
+body{
+    font-family: "Times New Roman", Times, serif;
+    background: linear-gradient(to right, #2b0000, #5c0000);
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Main Heading */
+h1{
+    color: gold;
+    font-size: 60px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-shadow: 3px 3px 10px black;
+}
+
+/* Welcome Text */
+p{
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffe8a3;
+}
+
+/* Menu Container */
+.menu-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+/* Food Cards */
+.food-card{
+    background: linear-gradient(to bottom, #fff5cc, #ffd700);
+    width: 240px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 6px 20px rgba(255,215,0,0.5);
+    transition: 0.3s;
+    border: 3px solid gold;
+}
+
+/* Hover Effect */
+.food-card:hover{
+    transform: scale(1.08);
+    box-shadow: 0px 10px 30px rgba(255,215,0,0.9);
+}
+
+/* Food Name */
+.food-card h2{
+    color: darkred;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+/* Food Details */
+.food-card p{
+    color: black;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Form Styling */
+
+form{
+    margin-top: 50px;
+}
+
+input{
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid gold;
+    font-size: 18px;
+}
+
+button{
+    background-color: gold;
+    color: darkred;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkred;
+    color: gold;
+    transition: 0.3s;
+}

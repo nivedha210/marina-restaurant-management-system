@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Bill</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <h1>🧾 Marina Restaurant Bill</h1>
+
+    <div class="food-card">
+
+        <p>Customer: {{ customer_name }}</p>
+
+        <p>Food Item: {{ food_name }}</p>
+
+        <p>Quantity: {{ quantity }}</p>
+
+        <p>Subtotal: ₹{{ subtotal }}</p>
+
+        <p>GST (18%): ₹{{ gst }}</p>
+
+        <p>Total Amount: ₹{{ total_price }}</p>
+
+    </div>
+
+</body>
+
+</html>

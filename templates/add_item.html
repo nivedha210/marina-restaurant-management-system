@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Add Food Item</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <h1>✨ Add New Food Item ✨</h1>
+
+    <form method="POST">
+
+        <input type="text"
+               name="food_name"
+               placeholder="Enter Food Name"
+               required>
+
+        <br><br>
+
+        <input type="number"
+               name="price"
+               placeholder="Enter Price"
+               required>
+
+        <br><br>
+
+        <input type="text"
+               name="category"
+               placeholder="Enter Category"
+               required>
+
+        <br><br>
+
+        <button type="submit">Add Item</button>
+
+    </form>
+
+</body>
+
+</html>

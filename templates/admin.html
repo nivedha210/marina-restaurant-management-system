@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <h1>📊 Marina Restaurant Analytics</h1>
+
+    <div class="food-card">
+
+        <p>Total Orders: {{ total_orders }}</p>
+
+        <p>Total Revenue: ₹{{ total_revenue }}</p>
+
+    </div>
+
+    <h2>🔥 Most Ordered Items</h2>
+
+    {% for item in most_sold %}
+
+    <div class="food-card">
+
+        <p>{{ item[0] }}</p>
+
+        <p>Orders: {{ item[1] }}</p>
+
+    </div>
+
+    {% endfor %}
+
+</body>
+
+</html>

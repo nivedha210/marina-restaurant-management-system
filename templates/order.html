@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Place Order</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <h1>🍽️ Place Your Order</h1>
+
+    <form method="POST">
+
+        <input type="text"
+               name="customer_name"
+               placeholder="Customer Name"
+               required>
+
+        <br><br>
+
+        <select name="food_name">
+
+            {% for item in items %}
+
+            <option value="{{ item.food_name }}">
+                {{ item.food_name }} - ₹{{ item.price }}
+            </option>
+
+            {% endfor %}
+
+        </select>
+
+        <br><br>
+
+        <input type="number"
+               name="quantity"
+               placeholder="Quantity"
+               required>
+
+        <br><br>
+
+        <button type="submit">Place Order</button>
+
+    </form>
+
+</body>
+
+</html>

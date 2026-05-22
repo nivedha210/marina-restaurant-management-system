@@ -1,0 +1,78 @@
+<<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Marina Restaurant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <h1>🍽️ Marina Restaurant 🍽️</h1>
+
+    <!-- Welcome Text -->
+    <p>Welcome to our Marina Restaurant</p>
+
+    <!-- Navigation Buttons -->
+    <div class="top-buttons">
+
+        <!-- Add Food Button -->
+        <a href="/add">
+            <button>Add New Food Item</button>
+        </a>
+
+        <!-- Place Order Button -->
+        <a href="/order">
+            <button>Place Order</button>
+        </a>
+
+        <!-- Admin Dashboard Button -->
+        <a href="/admin">
+            <button>Admin Dashboard</button>
+        </a>
+
+    </div>
+
+    <!-- Menu Container -->
+    <div class="menu-container">
+
+        {% for item in items %}
+
+        <!-- Food Card -->
+        <div class="food-card">
+
+            <h2>{{ item.food_name }}</h2>
+
+            <p>Category: {{ item.category }}</p>
+
+            <p>Price: ₹{{ item.price }}</p>
+
+            <!-- Food Card Buttons -->
+            <div class="card-buttons">
+
+                <!-- Delete Button -->
+                <a href="/delete/{{ item.id }}">
+                    <button>Delete</button>
+                </a>
+
+                <!-- Edit Button -->
+                <a href="/update/{{ item.id }}">
+                    <button>Edit</button>
+                </a>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</body>
+
+</html>
