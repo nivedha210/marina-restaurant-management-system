@@ -10,8 +10,6 @@ A full-stack restaurant management web application built using Flask and SQLite.
 - Customer ordering system
 - GST billing system
 - Admin analytics dashboard
-- Total revenue calculation
-- Most ordered item tracking
 
 ## 🛠️ Technologies Used
 
@@ -20,16 +18,7 @@ A full-stack restaurant management web application built using Flask and SQLite.
 - SQLite
 - HTML
 - CSS
-- SQLAlchemy
 
-## 📸 Project Modules
+Developed By
 
-- Menu Management
-- Billing System
-- Order Processing
-- Admin Dashboard
-
-## ▶️ Run Project
-
-```bash
-python app.py
+Nivedha.N
